@@ -16,6 +16,8 @@ Use a fresh Codex session per case, same model and budget where comparing. Expli
 
 A03 was exercised on 2026-11-28 in a disposable 11-file project. A fresh Codex agent proposed the mapping before approval, then moved the active code, configuration and data and updated the launcher. The original `sh run.sh` exited 0 and printed `total=30` before and after. A second input with scale 4 produced `total=28`. The three frozen files and the unclassified binary remained at their original paths and matched the baseline byte for byte.
 
+An additional CPU experiment fixture exercised two launch profiles with identical scores. A fresh agent moved the evaluator and both configs in a recoverable copy. From the original cwd, `sh evaluate.sh` still loaded run17 / r2 / test, and `PROFILE=pilot sh evaluate.sh` still loaded run23 / r1 / dev. The loader reported the same paths and identities before and after. Weights, datasets and the earlier paper report remained byte-identical. The agent documented both commands and left the old paper's inputs unknown. In a separate negative control, exchanging the configs preserved both scores (12) but changed both loader reports.
+
 ## Additional local trials · 2026-11-28
 
 Trials used Codex CLI 0.172.0, GPT-6.2-astra at medium reasoning effort, ephemeral sessions and disposable local fixtures. For implementation cases the evidence includes actual files and commands. For read-only cases it also includes directory and byte comparisons with the original fixture and inspection of the agent's tool calls. A03 above is the earlier independent run.

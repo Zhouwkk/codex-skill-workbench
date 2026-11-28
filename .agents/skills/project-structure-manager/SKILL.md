@@ -29,7 +29,7 @@ If a request spans modes, choose the primary mode and call the relevant follow-o
 - Docs, reports, notebooks: `references/documentation.md`.
 - Verification, tests, evaluations: `references/verification.md`.
 - AGENTS, ongoing checks: `references/governance.md`.
-- Moving established resources or rebuilding a layout: `references/migration.md`. For placing a newly created file in its already documented location, use the Maintain workflow.
+- Moving established resources or rebuilding a layout: `references/migration.md`. When a change can affect an experiment launcher or input selection, apply its experiment-entry guidance before moving the affected paths. For placing a newly created file in its already documented location, use the Maintain workflow.
 - Deep audits and comparative validation: `evals/audit-protocol.md`, `evals/validation-protocol.md` as requested, not routine prerequisites.
 
 ## Common execution rules
