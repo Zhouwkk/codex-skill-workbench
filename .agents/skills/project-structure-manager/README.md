@@ -36,7 +36,7 @@ fi
 python3 evals/test_tools.py
 ```
 
-19 项隔离工具测试已通过。独立 Codex 会话在临时项目中完成了 A03 的方案和实物迁移；原启动命令输出一致，冻结结果及用途未知的文件均原位保全。其余 Agent 用例、自然语言触发、跨会话治理及真实项目收益仍待验证。evals/agent-cases.md 提供验收任务，traceability.md 为需求追踪。工具不能跟随外部 symlink 或证明全部恢复、动态引用、脚本语义；不提供自动 Hooks/CI，也不自动捕获敏感日志或完整运行环境。运行记录工具不是 sandbox。目录标准为候选设计 V1.0-rc.4，Skill 版本 V0.1.0，尚非真实项目验证后的稳定版。
+19 项隔离工具测试已通过。A01–A10 已在隔离临时项目中运行。重建后保住了原启动命令与历史结果；跨会话试验中，新测试与演示输出分别进入 `tests/` 和 `outputs/`。增量维护曾额外列出归档路径，修订后项目级安装复测通过。各用例结果、触发方式、跨会话对照和开销见[验收记录](evals/agent-cases.md)。真实项目的长期收益仍待验证。traceability.md 为需求追踪。工具不能跟随外部 symlink 或证明全部恢复、动态引用、脚本语义；不提供自动 Hooks/CI，也不自动捕获敏感日志或完整运行环境。运行记录工具不是 sandbox。目录标准为候选设计 V1.0-rc.4，Skill 版本 V0.1.0，尚非真实项目验证后的稳定版。
 
 ## 依据
 RC.4 原规范及验证协议来自本次设计过程，按主题保留在 references 和 evals；官方 Skill 组织参考 https://developers.openai.com/api/docs/guides/tools-skills 、https://developers.openai.com/api/reference/cli 、https://developers.openai.com/blog/eval-skills 。
