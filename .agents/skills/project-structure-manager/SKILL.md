@@ -8,7 +8,7 @@ description: Initialize new projects, standardize cloned repositories, reconstru
 Make projects predictable for their human owner: a common physical layout, usable entry points, accessible data and results, preserved evidence, and sustainable maintenance. Do not merely describe a messy layout. Standardize editable owned resources by default; technical contracts, upstream synchronization, independent deliveries, frozen evidence and genuine simplicity justify explicit exceptions. Safety, authorization, existing behavior and data integrity are hard constraints. Do not create empty directories just to match a template.
 
 ## Route the task
-**Incremental maintenance of named changes:** go straight to `references/workflows/maintain.md` and the project rules. The supplied paths are the inventory. Start with `git status --short -- <named paths>` or read those paths directly; inspect their actual destinations and consumers as needed. Do not start with a bare `rg --files`, recursive listing, or archive scan.
+**Incremental maintenance of named changes:** go straight to `references/workflows/maintain.md` and the project rules. The supplied paths are the inventory. Use scoped Git status/diff or read the named files directly. Keep that scope through reference lookup and final verification: give search tools explicit consumer paths. A filename search rooted at `.` still reads unrelated directories even if it returns no matches. Expand only along a specific dependency.
 
 For other requests, identify target root, requested mode, role/lifecycle, upstream obligations, actual active tasks, authorization and available evidence. Never infer current versions from names/dates alone. Read `references/core-standard.md` for P01–P12 and the layout, then exactly the relevant workflow below. Paths here are relative to this skill directory, not project root. If a required file is missing, report it rather than broadly searching outside authorized scope.
 
@@ -29,7 +29,7 @@ If a request spans modes, choose the primary mode and call the relevant follow-o
 - Docs, reports, notebooks: `references/documentation.md`.
 - Verification, tests, evaluations: `references/verification.md`.
 - AGENTS, ongoing checks: `references/governance.md`.
-- Moving/rebuilding existing content: `references/migration.md` (mandatory for relocation).
+- Moving established resources or rebuilding a layout: `references/migration.md`. For placing a newly created file in its already documented location, use the Maintain workflow.
 - Deep audits and comparative validation: `evals/audit-protocol.md`, `evals/validation-protocol.md` as requested, not routine prerequisites.
 
 ## Common execution rules
