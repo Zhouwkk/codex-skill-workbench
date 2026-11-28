@@ -1,0 +1,1 @@
+{"required_paths":["README.md","AGENTS.md"],"root_exceptions":[{"path":"app","reason":"Framework-required entry verified in project build config"}],"placements":[{"path":"scripts/train.sh","role":"scripts"}]}
